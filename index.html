@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>javaScrip-resumo</title>
+  <link rel="stylesheet" href="index.css">
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+  <h1>Estudo de forms em js</h1>
+  <form action="http://127.0.0.1:5500/index.html" name="info" id="info" method="get">
+    <label for="nome">Nome</label>
+    <input type="text" name="nome" id="nome">
+    <fieldset>
+      <legend>Pagamento</legend>
+      <label for="pg">escolha a sua forma de Pagamento</label>
+      <select aria-labelledby="pg" name="pg" id="pg">
+        <option value="pix">pix</option>
+        <option value="cartão">cartão</option>
+        <option value="boleto">boleto</option>
+        <option value="carnê">carnê</option>
+      </select>
+    </fieldset>
+  </form>
+
+  <div id="frase"></div>
+</body>
+</html>
